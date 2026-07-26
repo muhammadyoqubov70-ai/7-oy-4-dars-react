@@ -33,7 +33,7 @@ export default function PostCard({ post, onToggleLike, onToggleDownload }) {
   return (
     <Link
       to={`/post/${id}`}
-      className="group relative block rounded-xl overflow-hidden bg-gray-100 mb-4"
+      className="group relative block rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800 mb-4"
     >
       <img
         src={src}

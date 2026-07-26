@@ -13,7 +13,7 @@ export default function PostDetail() {
   if (!post) {
     return (
       <main className="max-w-3xl mx-auto px-6 py-16 text-center">
-        <p className="text-gray-500 mb-4">Post topilmadi.</p>
+        <p className="text-gray-500 dark:text-gray-400 mb-4">Post topilmadi.</p>
         <Link to="/" className="text-[#6c5ce7] font-medium">
           Bosh sahifaga qaytish
         </Link>
@@ -36,7 +36,7 @@ export default function PostDetail() {
     <main className="max-w-5xl mx-auto px-6 py-10">
       <button
         onClick={() => navigate(-1)}
-        className="text-sm text-gray-500 hover:text-gray-900 mb-6 flex items-center gap-1"
+        className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white mb-6 flex items-center gap-1"
       >
         ← Orqaga
       </button>
@@ -45,8 +45,8 @@ export default function PostDetail() {
         <img src={src} alt={title} className="w-full rounded-xl object-cover" />
 
         <div>
-          <h1 className="text-2xl font-semibold text-gray-900 mb-1">{title}</h1>
-          <p className="text-gray-500 mb-6">{author}</p>
+          <h1 className="text-2xl font-semibold text-gray-900 dark:text-white mb-1">{title}</h1>
+          <p className="text-gray-500 dark:text-gray-400 mb-6">{author}</p>
 
           <div className="flex items-center gap-3">
             <button
@@ -54,7 +54,7 @@ export default function PostDetail() {
               className={`px-4 py-2 rounded-full border text-sm font-medium transition-colors ${
                 liked
                   ? "bg-[#6c5ce7] text-white border-[#6c5ce7]"
-                  : "border-gray-300 text-gray-700 hover:border-gray-400"
+                  : "border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-200 hover:border-gray-400 dark:hover:border-gray-600"
               }`}
             >
               ♥ {likes}
@@ -62,7 +62,7 @@ export default function PostDetail() {
 
             <button
               onClick={() => toggleDownload(post.id)}
-              className="px-4 py-2 rounded-full border border-gray-300 text-sm font-medium text-gray-700 hover:border-gray-400"
+              className="px-4 py-2 rounded-full border border-gray-300 dark:border-gray-700 text-sm font-medium text-gray-700 dark:text-gray-200 hover:border-gray-400 dark:hover:border-gray-600"
             >
               ⬇ {downloads}{downloaded ? " ✓" : ""}
             </button>
@@ -70,7 +70,7 @@ export default function PostDetail() {
             {isOwner && (
               <button
                 onClick={handleDelete}
-                className="px-4 py-2 rounded-full border border-red-200 text-sm font-medium text-red-600 hover:bg-red-50"
+                className="px-4 py-2 rounded-full border border-red-200 dark:border-red-900 text-sm font-medium text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-950"
               >
                 O\'chirish
               </button>

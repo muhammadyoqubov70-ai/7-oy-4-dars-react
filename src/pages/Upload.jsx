@@ -36,28 +36,28 @@ export default function Upload() {
 
   return (
     <main className="max-w-lg mx-auto px-6 py-16">
-      <h1 className="text-2xl font-semibold text-gray-900 mb-6">Rasm yuklash</h1>
+      <h1 className="text-2xl font-semibold text-gray-900 dark:text-white mb-6">Rasm yuklash</h1>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Sarlavha</label>
+          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Sarlavha</label>
           <input
             type="text"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Masalan: Modern Concrete Facade"
-            className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:border-[#6c5ce7]"
+            className="w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 text-gray-900 dark:text-white focus:outline-none focus:border-[#6c5ce7]"
           />
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Rasm</label>
+          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Rasm</label>
           <input
             type="file"
             accept="image/*"
             onChange={handleFileChange}
             required
-            className="w-full text-sm"
+            className="w-full text-sm text-gray-700 dark:text-gray-300"
           />
         </div>
 

@@ -21,28 +21,28 @@ export default function Login() {
 
   return (
     <main className="max-w-md mx-auto px-6 py-16">
-      <h1 className="text-2xl font-semibold text-gray-900 mb-6">Kirish</h1>
+      <h1 className="text-2xl font-semibold text-gray-900 dark:text-white mb-6">Kirish</h1>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Email</label>
+          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Email</label>
           <input
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
-            className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:border-[#6c5ce7]"
+            className="w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 text-gray-900 dark:text-white focus:outline-none focus:border-[#6c5ce7]"
           />
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Parol</label>
+          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Parol</label>
           <input
             type="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required
-            className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:border-[#6c5ce7]"
+            className="w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 text-gray-900 dark:text-white focus:outline-none focus:border-[#6c5ce7]"
           />
         </div>
 
@@ -56,7 +56,7 @@ export default function Login() {
         </button>
       </form>
 
-      <p className="text-sm text-gray-500 mt-6">
+      <p className="text-sm text-gray-500 dark:text-gray-400 mt-6">
         Hisobingiz yo\'qmi?{" "}
         <Link to="/register" className="text-[#6c5ce7] font-medium">
           Ro\'yxatdan o\'tish
